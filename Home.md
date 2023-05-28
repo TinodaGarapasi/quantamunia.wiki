@@ -1,11 +1,7 @@
-In this project, the aim is to explore the potential of quantum computers for
-simple machine learning tasks. A key focus should be on comparing the per-
-formance of classical machine learning algorithms with available approaches to
-quantum machine learning. The goal is to devise ways to benchmark quantum
-machine learning models and to understand how they compare to classical algo-
-rithms in terms of cost, performance, speed, interpretability, and reproducibility.
-This projects should focuses on an infrastructure to meaningfully compare
-approaches: classical, simulated, and deployed across different quantum archi-
+In this project, the aim is to explore the potential of quantum computers for simple machine learning tasks. A key focus should be on comparing the 
+performance of classical machine learning algorithms with available approaches to quantum machine learning. The goal is to devise ways to benchmark quantum machine learning models and to understand how they compare to classical algorithms in terms of cost, performance, speed, interpretability, and reproducibility.
+
+This projects focuses on an infrastructure to meaningfully compare approaches: classical, simulated, and deployed across different quantum archi-
 tectures. The project doesn’t strictly need models to perform “well”. A poten-
 tial objective could be to build upon the findings of previous research [11] and
 investigate whether the results and observations generated in simulation can be
